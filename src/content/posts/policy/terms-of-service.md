@@ -21,7 +21,7 @@ If you do not agree with any part of these terms, please do not use our website.
 
 ## 1. Scope & Nature of the Service
 
-**OkeyReview Goods** operates strictly as an independent consumer product review, testing, and buying guide publishing platform:
+**OkeyReview Goods** operates strictly as an independent publisher of consumer product comparisons and buying guides:
 * We provide educational and informational content evaluating physical consumer products (home living, beauty & skincare, automotive gear, and lifestyle products).
 * **OkeyReview Goods is NOT a retailer, seller, distributor, or manufacturer.** We do not process orders, manage inventory, charge credit cards, or ship physical goods.
 
@@ -54,7 +54,7 @@ While our editorial team makes every effort to provide accurate, up-to-date spec
 
 ## 5. Intellectual Property Rights
 
-All written reviews, testing methodologies, original photography, graphic illustrations, and layout styling published on OkeyReview Goods are the intellectual property of OkeyReview Goods and Tan Le, protected by international copyright laws.
+All written guides, comparison tables, graphic illustrations, and layout styling published on OkeyReview Goods are the intellectual property of OkeyReview Goods and Tan Le, protected by international copyright laws.
 
 You may not scrape, reproduce, republish, or syndicate our content for commercial purposes without prior written authorization.
 

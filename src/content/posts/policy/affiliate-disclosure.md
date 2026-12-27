@@ -1,7 +1,7 @@
 ---
 author: Tan Le
 pubDatetime: 2026-08-01T00:00:00Z
-modDatetime: 2026-08-24T00:00:00Z
+modDatetime: 2026-12-27T00:00:00Z
 title: Affiliate Disclosure & Advertising Transparency
 slug: policy/affiliate-disclosure
 featured: false
@@ -13,7 +13,7 @@ tags:
 description: "FTC compliance, Amazon Associates statement, and multi-network affiliate disclosure for OkeyReview Goods."
 ---
 
-At **OkeyReview Goods** ([https://goods.okeyreview.com/](https://goods.okeyreview.com/)), our goal is to help consumers make confident purchasing decisions by publishing authentic, research-backed, and hands-on reviews of physical consumer products.
+At **OkeyReview Goods** ([https://goods.okeyreview.com/](https://goods.okeyreview.com/)), our goal is to help consumers make confident purchasing decisions by publishing research-based comparisons of physical consumer products.
 
 In full transparency with our readers and in strict compliance with the **Federal Trade Commission (FTC) 16 CFR Part 255 ("Guides Concerning the Use of Endorsements and Testimonials in Advertising")**, this document details our affiliate relationships, monetization policies, and editorial independence.
 
@@ -21,7 +21,7 @@ In full transparency with our readers and in strict compliance with the **Federa
 
 ## 1. FTC Affiliate Disclosure Statement
 
-Links on **OkeyReview Goods** are affiliate links. This means that if you click on a product link or button and make a qualifying purchase on an external merchant website, we may earn an affiliate commission at **no additional cost to you**.
+Some links on **OkeyReview Goods** are affiliate links. We mark them on the page. If you click on one of these links and make a qualifying purchase on an external merchant website, we may earn an affiliate commission at **no additional cost to you**.
 
 ```
 [ Reader Clicks Product Link ] ──► [ Merchant Platform (e.g. Amazon) ] ──► [ Reader Completes Order ]
@@ -60,13 +60,13 @@ In addition to Amazon Associates, OkeyReview Goods participates in affiliate and
 
 ---
 
-## 5. Editorial Independence & Rating Integrity
+## 5. Editorial Independence
 
 Our commercial relationships have **zero influence** on our editorial content:
 
-* **Independent Testing:** Products are evaluated based on physical build quality, material safety, practical performance, and consumer value.
-* **Balanced Verdicts:** We highlight real drawbacks and limitations in every review. We never publish positive ratings solely because a high commission rate is offered.
-* **No Sponsored Bias:** If we test a substandard product, we will not recommend it, regardless of commercial affiliate opportunities.
+* **Research-Based Comparisons:** We compare products using published specifications and independent sources. Unless a page says otherwise, we have not tested the products ourselves.
+* **Balanced Verdicts:** We highlight real drawbacks and limitations in every review. We never recommend a product solely because a high commission rate is offered.
+* **No Sponsored Bias:** If the evidence suggests that a product is poor, we will not recommend it, regardless of any commission.
 
 ---
 

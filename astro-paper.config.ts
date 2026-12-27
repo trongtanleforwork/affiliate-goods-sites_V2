@@ -5,7 +5,7 @@ export default defineAstroPaperConfig({
     url: "https://goods.okeyreview.com/",
     title: "OkeyReview Goods",
     description:
-      "Expert, unbiased physical product reviews, hands-on tests, and curated buying guides for home living, beauty, automotive gear, and everyday lifestyle goods.",
+      "Clear product comparisons and buying guides for home living, beauty, automotive gear and everyday goods, based on published specs and linked sources.",
     author: "Tan Le",
     profile: "https://goods.okeyreview.com/about/",
     ogImage: "og.png",
