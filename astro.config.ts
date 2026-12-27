@@ -18,6 +18,7 @@ import {
   transformerNotationWordHighlight,
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
+import { rehypeReview } from "./src/utils/rehypeReview";
 import config from "./astro-paper.config";
 
 export default defineConfig({
@@ -49,10 +50,10 @@ export default defineConfig({
         remarkToc,
         [remarkCollapse, { test: "Table of contents" }],
       ],
-      rehypePlugins: [rehypeCallouts],
+      rehypePlugins: [rehypeCallouts, [rehypeReview, { site: config.site.url }]],
     }),
     shikiConfig: {
-      themes: { light: "min-light", dark: "night-owl" },
+      themes: { light: "github-light-default", dark: "github-dark-default" },
       defaultColor: false,
       wrap: false,
       transformers: [
@@ -90,9 +91,29 @@ export default defineConfig({
       cssVariable: "--font-google-sans-code",
       provider: fontProviders.google(),
       fallbacks: ["monospace"],
-      weights: [300, 400, 500, 600, 700],
-      styles: ["normal", "italic"],
-      formats: ["woff", "ttf"],
+      weights: [400, 700],
+      styles: ["normal"],
+      subsets: ["latin"],
+    },
+    // Share images only: they are drawn at build time and cannot read woff2.
+    // Kept apart so readers never download these larger files.
+    {
+      name: "Bricolage Grotesque",
+      cssVariable: "--font-card-title",
+      provider: fontProviders.google(),
+      weights: [700],
+      styles: ["normal"],
+      subsets: ["latin"],
+      formats: ["woff"],
+    },
+    {
+      name: "Source Sans 3",
+      cssVariable: "--font-card-text",
+      provider: fontProviders.google(),
+      weights: [600],
+      styles: ["normal"],
+      subsets: ["latin"],
+      formats: ["woff"],
     },
   ],
   env: {

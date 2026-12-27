@@ -8,7 +8,7 @@ export default defineAstroPaperConfig({
       "Expert, unbiased physical product reviews, hands-on tests, and curated buying guides for home living, beauty, automotive gear, and everyday lifestyle goods.",
     author: "Tan Le",
     profile: "https://goods.okeyreview.com/about/",
-    ogImage: "default-og.jpg",
+    ogImage: "og.png",
     lang: "en",
     timezone: "UTC",
     dir: "ltr",
@@ -20,7 +20,7 @@ export default defineAstroPaperConfig({
   },
   features: {
     lightAndDarkMode: true,
-    dynamicOgImage: false,
+    dynamicOgImage: true,
     showArchives: true,
     showBackButton: true,
     editPost: {
