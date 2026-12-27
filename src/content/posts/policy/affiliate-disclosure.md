@@ -10,7 +10,7 @@ tags:
   - policies
   - legal
   - compliance
-description: "FTC compliance, Amazon Associates statement, and multi-network affiliate disclosure for OkeyReview Goods."
+description: "How affiliate links work on OkeyReview Goods, which partner we currently link to, and how we keep our guides independent."
 ---
 
 At **OkeyReview Goods** ([https://goods.okeyreview.com/](https://goods.okeyreview.com/)), our goal is to help consumers make confident purchasing decisions by publishing research-based comparisons of physical consumer products.
@@ -23,44 +23,26 @@ In full transparency with our readers and in strict compliance with the **Federa
 
 Some links on **OkeyReview Goods** are affiliate links. We mark them on the page. If you click on one of these links and make a qualifying purchase on an external merchant website, we may earn an affiliate commission at **no additional cost to you**.
 
-```
-[ Reader Clicks Product Link ] ──► [ Merchant Platform (e.g. Amazon) ] ──► [ Reader Completes Order ]
-                                                                                   │
-                                                                                   ▼
-                                                   [ Merchant Pays OkeyReview a Referral Fee at $0 Extra Cost to Reader ]
-```
+---
+
+## 2. Our Current Affiliate Partner
+
+As of December 2026, we use affiliate links for one brand:
+
+* **POCOCO** (pococo.com), through the brand's own referral link
+
+Links to other shops and brands on this site are ordinary links, and we earn nothing from them. We will update this list if that changes.
 
 ---
 
-## 2. Amazon Associates Program Disclosure
+## 3. How Commissions Affect You (The Consumer)
 
-**goods.okeyreview.com is a participant in the Amazon Services LLC Associates Program**, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com and affiliated international marketplaces.
-
-*As an Amazon Associate, we earn from qualifying purchases.*
-
-Amazon, the Amazon logo, AmazonSupply, and the AmazonSupply logo are trademarks of Amazon.com, Inc. or its affiliates.
-
----
-
-## 3. Other Affiliate & Partner Networks
-
-In addition to Amazon Associates, OkeyReview Goods participates in affiliate and referral programs operated by leading global affiliate networks and merchant direct platforms, including but not limited to:
-* **ShareASale** (Awin Group)
-* **CJ Affiliate** (Commission Junction)
-* **Impact.com** (Impact Radius)
-* **Rakuten Advertising**
-* **Direct Manufacturer & Brand Affiliate Programs**
-
----
-
-## 4. How Commissions Affect You (The Consumer)
-
-* **Zero Price Inflation:** Clicking an affiliate link does **NOT** increase the price of the item. You pay the exact same retail price—or lower if we provide an exclusive promotional discount code.
+* **Zero Price Inflation:** Clicking an affiliate link does **NOT** increase the price of the item. You pay the same retail price.
 * **Pricing & Availability:** Prices, discount codes, stock availability, and shipping terms displayed on merchant websites fluctuate dynamically and are outside our direct control. Always verify the final checkout total on the merchant's checkout page.
 
 ---
 
-## 5. Editorial Independence
+## 4. Editorial Independence
 
 Our commercial relationships have **zero influence** on our editorial content:
 
@@ -70,9 +52,9 @@ Our commercial relationships have **zero influence** on our editorial content:
 
 ---
 
-## 6. Official Contact & Verification
+## 5. Official Contact & Verification
 
-If you have questions regarding our affiliate partnerships, FTC compliance, or editorial guidelines:
+If you have questions regarding our affiliate links, FTC compliance, or editorial guidelines:
 
 * **Editorial & Inquiries:** [info.okeyreview@gmail.com](mailto:info.okeyreview@gmail.com)
 * **Facebook:** [facebook.com/okeyreview](https://www.facebook.com/okeyreview/)

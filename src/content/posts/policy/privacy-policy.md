@@ -1,7 +1,7 @@
 ---
 author: Tan Le
 pubDatetime: 2026-08-01T00:00:00Z
-modDatetime: 2026-08-24T00:00:00Z
+modDatetime: 2026-12-27T00:00:00Z
 title: Privacy Policy
 slug: policy/privacy-policy
 featured: false
@@ -45,10 +45,10 @@ If you contact us via email, submit product review requests, or interact via soc
 
 ## 3. Cookies, Tracking & Affiliate Attribution
 
-OkeyReview Goods participates in affiliate programs (including Amazon Associates, ShareASale, CJ Affiliate, and Impact). 
+Some links on OkeyReview Goods are affiliate links. Our [Affiliate Disclosure](/posts/policy/affiliate-disclosure/) names the partners we currently use.
 
 ### How Affiliate Tracking Works:
-1. When you click an outbound link to a merchant site (e.g., Amazon.com), a tracking identifier or cookie is placed on your browser by the merchant network.
+1. When you click an affiliate link, the merchant's site may place a tracking identifier or cookie in your browser.
 2. This cookie allows the merchant to verify that you originated from OkeyReview Goods if you complete a qualifying purchase within a designated tracking window (typically 24 hours to 90 days).
 3. **These affiliate cookies contain no personally identifiable financial information (no credit card numbers, passwords, or personal billing addresses).**
 

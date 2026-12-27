@@ -47,7 +47,7 @@ If we test a product in person in the future, that guide will say what we did, w
 <div class="not-prose my-6 rounded-lg border border-border p-5 bg-muted/30">
   <h3 class="text-lg font-bold text-accent">Tan Le — Founder & Chief Product Reviewer</h3>
   <p class="mt-2 text-sm leading-relaxed text-foreground">
-    Tan Le is a technology enthusiast, consumer advocate, and digital product specialist with over 7 years of experience in product research and digital platforms. As the lead editor of OkeyReview Goods, Tan oversees every published buying guide, verifying that each recommendation lists its sources and follows FTC transparency guidelines.
+    Tan Le is a technology enthusiast, consumer advocate, and digital product specialist. As the lead editor of OkeyReview Goods, Tan oversees every published buying guide, verifying that each recommendation lists its sources and follows FTC transparency guidelines.
   </p>
   <p class="mt-3 text-xs text-muted-foreground">
     <strong>Editorial Contact:</strong> <a href="mailto:info.okeyreview@gmail.com" class="text-accent underline">info.okeyreview@gmail.com</a>

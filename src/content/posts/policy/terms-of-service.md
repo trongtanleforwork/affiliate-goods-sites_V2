@@ -29,7 +29,7 @@ If you do not agree with any part of these terms, please do not use our website.
 
 ## 2. Third-Party Purchases & Retailer Fulfillment
 
-When you click on an external merchant link (including Amazon, ShareASale, CJ Affiliate, Impact, or direct brand stores) and make a purchase:
+When you click on an external merchant link and make a purchase:
 * **Contractual Relationship:** Your purchase contract is formed solely between you and the respective third-party merchant.
 * **Fulfillment & Customer Care:** Order fulfillment, shipping timelines, packaging quality, billing accuracy, return policies, replacements, and manufacturer warranties are handled exclusively by the merchant.
 * **Disputes:** Any issues regarding product delivery, damaged items, or refund requests must be directed to the customer service department of the merchant where the order was placed.
